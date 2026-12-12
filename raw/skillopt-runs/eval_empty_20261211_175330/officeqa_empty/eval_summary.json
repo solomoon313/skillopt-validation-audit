@@ -1,0 +1,6 @@
+{
+  "split": "valid_unseen",
+  "n_items": 125,
+  "hard": 0.384,
+  "soft": 0.40598787878787873
+}

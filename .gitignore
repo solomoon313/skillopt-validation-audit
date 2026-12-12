@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Full local archive includes evaluator inputs and runtime settings.
+/raw/full/

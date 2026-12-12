@@ -1,0 +1,10 @@
+{
+  "action": "force_accept",
+  "time_s": 4915.2,
+  "prev_hard": 0.9,
+  "curr_hard": 0.85,
+  "update_origin": "slow_update_momentum",
+  "selection_hard": 0.7222222222222222,
+  "selection_soft": 0.7222222222222222,
+  "current_score": 0.7222222222222222
+}
